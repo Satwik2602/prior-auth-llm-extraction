@@ -1,6 +1,6 @@
 """
 ================================================================================
- prior-auth-extractor — Plaque Psoriasis (PsO) Prior Authorization Extraction
+ prior-auth-llm-extraction — Plaque Psoriasis (PsO) Prior Authorization Extraction
 
  FULLY STANDALONE — no external project files needed.
 

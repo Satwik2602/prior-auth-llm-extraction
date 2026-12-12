@@ -1,4 +1,4 @@
-# prior-auth-extractor
+# prior-auth-llm-extraction
 
 Turns Plaque Psoriasis (PsO) **Prior Authorization policy PDFs** into structured data. For each
 (policy, drug brand) pair it extracts **12 coverage parameters** (step therapy, reauthorization,
@@ -7,7 +7,7 @@ Score** that measures how hard the policy makes it for a patient to get the drug
 
 Built with **Llama 3.1 8B / 3.3 70B on Groq** for an internal GenAI hackathon.
 
-**[Live results dashboard →](https://satwik2602.github.io/prior-auth-extractor/)**
+**[Live results dashboard →](https://satwik2602.github.io/prior-auth-llm-extraction/)**
 
 ## How it works
 
@@ -36,8 +36,8 @@ flowchart LR
 ## Quickstart
 
 ```bash
-git clone https://github.com/Satwik2602/prior-auth-extractor.git
-cd prior-auth-extractor
+git clone https://github.com/Satwik2602/prior-auth-llm-extraction.git
+cd prior-auth-llm-extraction
 pip install -r requirements.txt
 
 export GROQ_API_KEY=...         # see .env.example
