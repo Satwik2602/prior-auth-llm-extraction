@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# data & pipeline artifacts (policy PDFs are not redistributed)
+data/pdfs/
+parsed_cache/
+groq_cache/
+central_output/
+*.log
+result.csv
+.ruff_cache/
